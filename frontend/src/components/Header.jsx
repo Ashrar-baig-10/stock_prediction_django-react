@@ -43,6 +43,12 @@ function Header() {
           ) : (
             <div>
               <Button
+                classname="btn-solid theme-info me-2"
+                text="Dashboard"
+                // onClickfunc={logoutFunc}
+                href="/dashboard"
+              />
+              <Button
                 classname="btn-solid theme-danger"
                 text="Logout"
                 onClickfunc={logoutFunc}

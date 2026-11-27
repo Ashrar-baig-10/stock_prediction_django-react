@@ -35,7 +35,7 @@ function Login() {
       console.log("login successful");
 
       if (response) {
-        navigate("/");
+        navigate("/dashboard");
         setIsLoggedin(true);
         setSuccess(true);
       }
